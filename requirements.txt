@@ -1,0 +1,14 @@
+Flask~=3.1.2
+pydub~=0.25.1
+numpy~=2.2.6
+pandas~=2.2.3
+joblib~=1.5.0
+matplotlib~=3.10.3
+seaborn~=0.13.2
+python_speech_features~=0.6
+scikit-learn~=1.6.1
+gTTS~=2.5.4
+deep-translator~=1.11.4
+SpeechRecognition~=3.14.4
+librosa~=0.11.0
+scipy~=1.15.3

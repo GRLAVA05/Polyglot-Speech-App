@@ -1,0 +1,18 @@
+# Environnements
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Audio
+static/uploads/
+static/outputs/
+*.wav
+
+# Modèles ML
+models/langue_models/
+*.gmm
+
+# Notebooks temporaires
+.ipynb_checkpoints/
+
